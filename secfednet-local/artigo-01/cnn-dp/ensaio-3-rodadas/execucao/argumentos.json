@@ -1,0 +1,50 @@
+{
+  "dados": "secfednet-local/artigo-01/cicids2017-corrigido",
+  "particao": "secfednet-local/artigo-01/cnn-validacao/particao",
+  "saida": "../resultados/dp-01",
+  "modo": "epsilon",
+  "epsilons": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+  ],
+  "clips": [
+    0.1,
+    0.5,
+    1.0,
+    5.0
+  ],
+  "sigmas": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rodadas": 3,
+  "delta_fator": 1.0,
+  "accountant": "rdp",
+  "ataque": "referencia",
+  "ataque_args": null,
+  "clientes_sem_dp": [],
+  "srv_clips": [
+    0.1,
+    1.0
+  ],
+  "srv_sigmas": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "delta_servidor": 1e-05,
+  "apenas": null,
+  "sem_normas": false,
+  "threads": 4,
+  "retomar": false
+}

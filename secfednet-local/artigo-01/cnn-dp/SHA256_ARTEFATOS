@@ -1,0 +1,16 @@
+6a4084be68eb0d6b26f22a7d2eb477f924872423c613ccae43ad0709ea070e46  secfednet-local/artigo-01/cnn-dp/ensaio-20-rodadas/execucao/analise/agregado.csv
+1ebeddad3373b6ad7d7ed8456855c2093c0964fe51a7c4740bb7c1114ee50063  secfednet-local/artigo-01/cnn-dp/ensaio-20-rodadas/execucao/analise/clipping_nenhum.png
+adc4ba02b1afe4e38326bed2cccfadcd0ca35a6ea8ec38fb36baf1c92d28687d  secfednet-local/artigo-01/cnn-dp/ensaio-20-rodadas/execucao/analise/tabela_trilemma.md
+a73ba33894b024c43d823ee4aba25fdc6eeff1660414f70f3dd5205b4337868f  secfednet-local/artigo-01/cnn-dp/ensaio-20-rodadas/execucao/analise/utilidade_macro_f1_cal_nenhum.png
+7f1bd8c161901e0fbd8862b1d43c58ac61600b0b04e82b3e7172cb72e803bcdb  secfednet-local/artigo-01/cnn-dp/ensaio-20-rodadas/execucao/analise/utilidade_recall_cal_nenhum.png
+2bbe9696cd9358dc9ded23ee539a67a025fecc5d2904d7a7b974f66071f31ce9  secfednet-local/artigo-01/cnn-dp/ensaio-20-rodadas/execucao/argumentos.json
+473229376100f5e1af2ee0639f884f76a7de54bf46b5bacc972d7e649b982621  secfednet-local/artigo-01/cnn-dp/ensaio-20-rodadas/execucao/resultados.jsonl
+2d15f745974fe32b9ae49b637abd0c761cc3fa4b29913b64337ec642837ce673  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/analise/agregado.csv
+64fe49057f49dc9cba25aeb9fb018c3d5a53f275c3c08ea464f1cfea0c61c5f3  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/analise/bsr_referencia_gatilho.png
+01b66f452e894e7ae463d616add71743f1bc08bad72e2150fe2651939acd9287  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/analise/clipping_referencia_gatilho.png
+715f9dbbc89e59d2e1e8c286aa4e4c2959900cdc33b403e324fa0dbd09659e9a  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/analise/pareto_macro_f1_05_referencia_gatilho.png
+f4d578ac2e1c0693550d1fcbf646c57854104cf5e2c7f7f97d5091e894d80631  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/analise/tabela_trilemma.md
+9e3e3aee96844ebe5c571ccbbee8a31e07876b45d26f9a9217a04a0b4441bfda  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/analise/utilidade_macro_f1_05_referencia_gatilho.png
+a4618c13d2b351c4b4563ea1e462a03fdcf35ea13824eefc04b48d8907ba89dc  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/analise/utilidade_recall_cal_referencia_gatilho.png
+ed51433e717ea7819707003b55fe1cadc8113948b46aede5ea66e2992edba9ab  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/argumentos.json
+afad88239ddf98ab47179fb69400bb46f8d883b4d8b0ba7e9ef715f9e9996cce  secfednet-local/artigo-01/cnn-dp/ensaio-3-rodadas/execucao/resultados.jsonl

@@ -1,0 +1,56 @@
+{
+  "dados": "secfednet-local/artigo-01/cicids2017-corrigido",
+  "particao": "secfednet-local/artigo-01/cnn-validacao/particao",
+  "saida": "../resultados/dp-piloto-sgd20",
+  "modo": "epsilon",
+  "epsilons": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+  ],
+  "clips": [
+    0.1,
+    0.5,
+    1.0,
+    5.0
+  ],
+  "sigmas": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "seeds": [
+    0
+  ],
+  "protocolo_base": "fedavg_sgd_20",
+  "rodadas": 20,
+  "otimizador": "sgd",
+  "lr": 0.01,
+  "agregacao": "uniforme",
+  "delta_fator": 1.0,
+  "accountant": "rdp",
+  "ataque": "nenhum",
+  "ataque_args": null,
+  "clientes_sem_dp": [],
+  "srv_clips": [],
+  "srv_sigmas": [],
+  "delta_servidor": 1e-05,
+  "apenas": [
+    "dp_e8_C5",
+    "dp_e4_C5",
+    "dp_e2_C5",
+    "dp_e1_C5",
+    "dp_e0.5_C5",
+    "dp_e8_C1",
+    "dp_e4_C1",
+    "dp_e2_C1",
+    "dp_e1_C1",
+    "dp_e0.5_C1"
+  ],
+  "sem_normas": true,
+  "threads": 4,
+  "retomar": true
+}
